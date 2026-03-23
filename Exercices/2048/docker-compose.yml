@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  game2048:
+    build: .
+    container_name: jeu-2048
+    ports:
+      - "8081:80"
+    networks:
+      - jeu-net
+networks:
+  jeu-net:
+    driver: bridge
